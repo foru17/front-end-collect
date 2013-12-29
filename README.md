@@ -88,6 +88,7 @@ https://github.com/foru17/luolei-dotfiles/blob/master/feedly.opml
 | lucifr |http://lucifr.com/|[@lucifr](http://weibo.com/lucifr)|[@lucifr](http://twittercom/lucifr)|[@lucifr](http://github.com/lucifr)| #|前端开发|
 | smallni |http://www.smallni.com/|[#](http://weibo.com/hzlzh)|[@Smallni](https://twitter.com/smallniding/)|[#](http://github.com/hzlzh)| 腾讯|前端开发|
 | TQ |http://targetkiller.net/|[@Piser-TQ](http://weibo.com/targetkiller)|[@tqtan](https://twitter.com/tqtan/)|[@targetkiller](https://github.com/targetkiller)| 腾讯 ISUX | 网页重构|
+| 听海JamiE |http://www.tinghaige.com/|[@听海JamiE](http://weibo.com/jamiexin)|[@JamieSoung](https://twitter.com/JamieSoung/)|[@tJamieSoung](https://github.com/JamieSoung)| # | 前端开发|
 
 
 ####一些社区
